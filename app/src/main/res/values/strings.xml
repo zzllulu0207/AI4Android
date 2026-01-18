@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">安卓单词笔记本</string>
+    <string name="input_hint">请输入英文文字，将自动提取所有单词</string>
+    <string name="btn_add_words">添加单词</string>
+    <string name="btn_clear_all">清空全部</string>
+    <string name="btn_delete">删除</string>
+    <string name="word_list_title">单词列表</string>
+    <string name="empty_hint">暂无单词记录\n点击上方输入框添加单词</string>
+</resources>

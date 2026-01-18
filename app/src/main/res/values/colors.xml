@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主题颜色 -->
+    <color name="primary_color">#6200EE</color>
+    <color name="primary_dark_color">#3700B3</color>
+    <color name="accent_color">#03DAC5</color>
+    
+    <!-- 文本颜色 -->
+    <color name="primary_text_color">#212121</color>
+    <color name="secondary_text_color">#757575</color>
+    <color name="status_text_color">#FFFFFF</color>
+    
+    <!-- 背景颜色 -->
+    <color name="background_color">#F5F5F5</color>
+    <color name="item_background_color">#FFFFFF</color>
+    <color name="item_border_color">#E0E0E0</color>
+    <color name="status_background_color">#6200EE</color>
+    
+    <!-- 按钮颜色 -->
+    <color name="button_clear_color">#F44336</color>
+    <color name="button_delete_color">#F44336</color>
+    
+    <!-- 分割线颜色 -->
+    <color name="divider_color">#E0E0E0</color>
+</resources>
